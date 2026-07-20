@@ -1,0 +1,56 @@
+{
+    "schemaVersion":  3,
+    "version":  "0.1.0-alpha.6",
+    "buildNumber":  "1006",
+    "channel":  "stable",
+    "packageKind":  "update",
+    "includedComponents":  [
+                               "app"
+                           ],
+    "components":  {
+                       "app":  {
+                                   "version":  "0.1.0-alpha.6",
+                                   "buildNumber":  "1006"
+                               },
+                       "runtime":  {
+                                       "version":  "1.0.0",
+                                       "buildNumber":  "1000"
+                                   },
+                       "models":  {
+                                      "version":  "1.0.0",
+                                      "buildNumber":  "1000"
+                                  }
+                   },
+    "requirements":  {
+                         "runtimeBuildNumber":  "1000",
+                         "modelsBuildNumber":  "1000"
+                     },
+    "baseline":  {
+                     "version":  "0.1.0-alpha.2",
+                     "installerUrl":  "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.2/TingQi-Setup-0.1.0-alpha.2-x64.exe"
+                 },
+    "freshInstaller":  {
+                           "version":  "0.1.0-alpha.6",
+                           "installerUrl":  "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.6/TingQi-Setup-0.1.0-alpha.6-x64.exe"
+                       },
+    "installer":  "TingQi-Update-0.1.0-alpha.6-x64.exe",
+    "bytes":  4702439,
+    "sha256":  "add33282c2000c44a02479b6fbfb3cc725ec9520c2066571bd13d2f8020dd39b",
+    "ed25519Signature":  "XE20zTdpkLrpMHZUIlM3skD5DkTPOEVzU/rdqgwVQcz5IxhCEAMXKAAdBHGFn4Zai/XTgXzcmypmDI//i0pQBQ==",
+    "packages":  {
+                     "update":  {
+                                    "installer":  "TingQi-Update-0.1.0-alpha.6-x64.exe",
+                                    "bytes":  4702439,
+                                    "sha256":  "add33282c2000c44a02479b6fbfb3cc725ec9520c2066571bd13d2f8020dd39b",
+                                    "ed25519Signature":  "XE20zTdpkLrpMHZUIlM3skD5DkTPOEVzU/rdqgwVQcz5IxhCEAMXKAAdBHGFn4Zai/XTgXzcmypmDI//i0pQBQ=="
+                                },
+                     "full":  {
+                                  "installer":  "TingQi-Setup-0.1.0-alpha.6-x64.exe",
+                                  "bytes":  441247956,
+                                  "sha256":  "70ba66a57ad4a6716ac60d5383ed7a9caf90fb55c1c9805fc8fddef041c39baf",
+                                  "ed25519Signature":  "Bbt18XPTxgNNxHY1zXyxrY7Wt0wd/UqcZHj0dKDfwxIcy4KEkQJBB0FML+EST/RYsH/CV4IolMDMq/NzGvhnBQ=="
+                              }
+                 },
+    "appcast":  "appcast-stable.xml",
+    "generatedAt":  "2026-07-20T22:00:51.4823114+00:00"
+}
