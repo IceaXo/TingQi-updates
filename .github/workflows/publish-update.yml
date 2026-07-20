@@ -1,0 +1,78 @@
+name: Publish signed TingQi update
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "releases/v*/**"
+      - ".github/workflows/publish-update.yml"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v0.1.0-alpha.5
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tingqi-update-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Locate and validate signed assets
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+          requested="${{ inputs.tag }}"
+          if [[ -n "$requested" ]]; then
+            tag="$requested"
+          else
+            tag="$(find releases -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort -V | tail -n 1)"
+          fi
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-[A-Za-z0-9.]+$ ]]
+          version="${tag#v}"
+          directory="releases/$tag"
+          installer="$directory/TingQi-Update-$version-x64.exe"
+          appcast="$directory/appcast-stable.xml"
+          manifest="$directory/update-manifest.json"
+          notes="$directory/release-notes.md"
+          for file in "$installer" "$appcast" "$manifest" "$notes"; do
+            test -f "$file"
+          done
+          expected="$(jq -r '.sha256' "$manifest")"
+          actual="$(sha256sum "$installer" | awk '{print $1}')"
+          test "$expected" = "$actual"
+          test "$(jq -r '.version' "$manifest")" = "$version"
+          grep -Fq "/releases/download/$tag/$(basename "$installer")" "$appcast"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "directory=$directory" >> "$GITHUB_OUTPUT"
+
+      - name: Create or replace GitHub Release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION: ${{ steps.release.outputs.version }}
+          DIRECTORY: ${{ steps.release.outputs.directory }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          assets=(
+            "$DIRECTORY/appcast-stable.xml"
+            "$DIRECTORY/update-manifest.json"
+            "$DIRECTORY/TingQi-Update-$VERSION-x64.exe"
+          )
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "${assets[@]}" --clobber
+            gh release edit "$TAG" --title "TingQi $VERSION" --notes-file "$DIRECTORY/release-notes.md" --latest
+          else
+            gh release create "$TAG" "${assets[@]}" --title "TingQi $VERSION" --notes-file "$DIRECTORY/release-notes.md" --latest
+          fi

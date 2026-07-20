@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>TingQi stable updates</title>
+    <description>Signed TingQi desktop updates</description>
+    <language>zh-CN</language>
+    <item>
+      <title>TingQi 0.1.0-alpha.5</title>
+      <sparkle:version>1005</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-alpha.5</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/IceaXo/TingQi-updates/releases/tag/v0.1.0-alpha.5</sparkle:releaseNotesLink>
+      <pubDate>Mon, 20 Jul 2026 17:08:28 GMT</pubDate>
+      <enclosure url="https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.5/TingQi-Update-0.1.0-alpha.5-x64.exe" sparkle:edSignature="QSlxTL+gxdMiziV7H4px9xVx5ayALDZEMoMQVdvvKSvvEwlkowaFpCws4RvtUCSO+kj912TKItl4OxXpfO/XBA==" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART /TINGQIUPDATE=1" sparkle:os="windows-x64" length="4683681" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
