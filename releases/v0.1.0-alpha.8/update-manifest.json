@@ -19,8 +19,8 @@
     "installerUrl": "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.2/TingQi-Setup-0.1.0-alpha.2-x64.exe"
   },
   "freshInstaller": {
-    "version": "0.1.0-alpha.7",
-    "installerUrl": "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.7/TingQi-Setup-0.1.0-alpha.7-x64.exe"
+    "version": "0.1.0-alpha.8",
+    "installerUrl": "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.8/TingQi-Setup-0.1.0-alpha.8-x64.exe"
   },
   "installer": "TingQi-Update-0.1.0-alpha.8-x64.exe",
   "bytes": 4711690,
@@ -32,6 +32,12 @@
       "bytes": 4711690,
       "sha256": "d1f3eba5bbb1b710e11e670e797ef5dd0229cb7e5e3a86cb515e7271cb1b26c0",
       "ed25519Signature": "G0orCdG31xsz7yHrR3QRKnHTiTXhxVEpRIRObG2IBbittDg01G4aPODWGTAkIDqwWU6AE7Y29sS3Tmja5TDLDg=="
+    },
+    "full": {
+      "installer": "TingQi-Setup-0.1.0-alpha.8-x64.exe",
+      "bytes": 441257797,
+      "sha256": "1686cb7e0bebc9145bcbb15ccda6b5f7951a88a7dd1a7eae4d5fd7da2ab057e4",
+      "ed25519Signature": "83aQ9kjlUATC9Z0jtdFovrBXjAPI+djN1BG7XnkE0N6BrFAAw8kRu8YZ3ah07shA+yCMQv1OH6l9GHFUy8/LCw=="
     }
   },
   "appcast": "appcast-stable.xml",
