@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>TingQi stable updates</title>
+    <description>Signed TingQi desktop updates</description>
+    <language>zh-CN</language>
+    <item>
+      <title>TingQi 0.1.0-alpha.8</title>
+      <sparkle:version>1008</sparkle:version>
+      <sparkle:shortVersionString>0.1.0-alpha.8</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/IceaXo/TingQi-updates/releases/tag/v0.1.0-alpha.8</sparkle:releaseNotesLink>
+      <pubDate>Tue, 21 Jul 2026 16:44:06 GMT</pubDate>
+      <enclosure url="https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.8/TingQi-Update-0.1.0-alpha.8-x64.exe" sparkle:edSignature="G0orCdG31xsz7yHrR3QRKnHTiTXhxVEpRIRObG2IBbittDg01G4aPODWGTAkIDqwWU6AE7Y29sS3Tmja5TDLDg==" sparkle:installerArguments="/SILENT /SP- /NOICONS /NORESTART /TINGQIUPDATE=1" sparkle:os="windows-x64" length="4711690" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>

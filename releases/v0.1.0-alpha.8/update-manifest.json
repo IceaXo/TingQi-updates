@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 3,
+  "version": "0.1.0-alpha.8",
+  "buildNumber": "1008",
+  "channel": "stable",
+  "packageKind": "update",
+  "includedComponents": ["app"],
+  "components": {
+    "app": { "version": "0.1.0-alpha.8", "buildNumber": "1008" },
+    "runtime": { "version": "1.0.0", "buildNumber": "1000" },
+    "models": { "version": "1.0.0", "buildNumber": "1000" }
+  },
+  "requirements": {
+    "runtimeBuildNumber": "1000",
+    "modelsBuildNumber": "1000"
+  },
+  "baseline": {
+    "version": "0.1.0-alpha.2",
+    "installerUrl": "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.2/TingQi-Setup-0.1.0-alpha.2-x64.exe"
+  },
+  "freshInstaller": {
+    "version": "0.1.0-alpha.7",
+    "installerUrl": "https://github.com/IceaXo/TingQi-updates/releases/download/v0.1.0-alpha.7/TingQi-Setup-0.1.0-alpha.7-x64.exe"
+  },
+  "installer": "TingQi-Update-0.1.0-alpha.8-x64.exe",
+  "bytes": 4711690,
+  "sha256": "d1f3eba5bbb1b710e11e670e797ef5dd0229cb7e5e3a86cb515e7271cb1b26c0",
+  "ed25519Signature": "G0orCdG31xsz7yHrR3QRKnHTiTXhxVEpRIRObG2IBbittDg01G4aPODWGTAkIDqwWU6AE7Y29sS3Tmja5TDLDg==",
+  "packages": {
+    "update": {
+      "installer": "TingQi-Update-0.1.0-alpha.8-x64.exe",
+      "bytes": 4711690,
+      "sha256": "d1f3eba5bbb1b710e11e670e797ef5dd0229cb7e5e3a86cb515e7271cb1b26c0",
+      "ed25519Signature": "G0orCdG31xsz7yHrR3QRKnHTiTXhxVEpRIRObG2IBbittDg01G4aPODWGTAkIDqwWU6AE7Y29sS3Tmja5TDLDg=="
+    }
+  },
+  "appcast": "appcast-stable.xml",
+  "generatedAt": "2026-07-21T16:44:06+00:00"
+}
